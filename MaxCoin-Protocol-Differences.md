@@ -10,6 +10,8 @@ MaxCoin addresses always begin with an <code>m</code> character (byte 110). The 
 
 The addresses are also computed differently to Bitcoin et al in that they use the Keccak algorithm internally. More detail can be found in the [MaxCoin Addresses](https://github.com/Max-Coin/maxcoin/wiki/MaxCoin-Addresses) Wiki article.
 
+An example MaxCoin address is <code>mQ1MSBXTRvV4ArwDksPiUBLWCmt7t9AkDi</code>.
+
 ### Ports
 
 The network ports used by MaxCoin are as follows:
