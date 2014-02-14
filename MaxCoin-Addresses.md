@@ -6,4 +6,6 @@ Addresses within MaxCoin are almost identical to those in Bitcoin. A MaxCoin add
     checksum = substr(SHA3(versioned_hash), -4)
     address = BASE58(concatenate(versioned_hash, checksum))
 
+This is essentially the same as with Bitcoin except using a single round of Keccak instead of a double round of SHA256 when calculating the checksum.
+
 Examples of how to generate MaxCoin addresses in a variety of languages can be found at https://github.com/Max-Coin/maxcoin-address-examples.
