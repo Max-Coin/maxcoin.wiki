@@ -9,3 +9,12 @@ Messages in the MaxCoin protocol begin with the bytes <code>{0xf9, 0xbe, 0xbb, 0
 MaxCoin addresses always begin with an <code>m</code> character (byte 110). The script addresses always begin with an <code>n</code> character (byte 112). Testnet addresses always begin with <code>t</code> (byte 127) and <code>u</code> (byte 130) respectively.
 
 The addresses are also computed differently to Bitcoin et al in that they use the Keccak algorithm internally. More detail can be found in the [MaxCoin Addresses](https://github.com/Max-Coin/maxcoin/wiki/MaxCoin-Addresses) Wiki article.
+
+### Ports
+
+The network ports used by MaxCoin are as follows:
+
+* 8668 for P2P
+* 8669 for RPC
+* 18668 for Testnet P2P
+* 18669 for Testnet RPC
