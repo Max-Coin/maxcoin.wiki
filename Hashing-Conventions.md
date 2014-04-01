@@ -6,7 +6,7 @@ The checksum used within the message format uses the [Keccak](Keccak Algorithm) 
 
 ### MaxCoin Addresses
 
-MaxCoin addresses are described in their own [page](MaxCoin Addresses).
+The address format within MaxCoin uses the [Keccak](Keccak Algorithm) algorithm in place of a double [SHA-256](http://en.wikipedia.org/wiki/SHA-2) hash. More detail about MaxCoin addresses can be found on the [MaxCoin Addresses](MaxCoin Addresses) page.
 
 ### Peers Database
 
