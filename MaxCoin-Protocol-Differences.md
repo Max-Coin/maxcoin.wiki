@@ -2,7 +2,17 @@ This page intends to highlight the main differences between the MaxCoin protocol
 
 ### Message Format
 
-Messages in the MaxCoin protocol begin with the bytes <code>{0xf9, 0xbe, 0xbb, 0xd2}</code>.
+Messages in the MaxCoin protocol begin with the bytes <code>{0xf9, 0xbe, 0xbb, 0xd2}</code>. Messages also use the Keccak hashing function for computation of the checksum.
+
+The complete message format can be seen below:
+
+```
+ 4 byte message start (0xf9, 0xbe, 0xbb, 0xd2)
+ 12 byte command (ASCII string determining contents)
+ 4 byte size (number of bytes in payload)
+ 4 byte checksum (Keccak hash of the message payload)
+ ? message payload
+```
 
 ### MaxCoin Addresses
 
