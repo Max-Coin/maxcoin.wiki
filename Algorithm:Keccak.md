@@ -1,3 +1,0 @@
-The [Keccak](http://en.wikipedia.org/wiki/SHA-3) algorithm, otherwise known as SHA-3, is a "sponge-constructed" hashing algorithm designed to act as an alternative to the popular [SHA-256](http://en.wikipedia.org/wiki/SHA-2). Keccak was chosen as the winner of a 5-year [competition](http://en.wikipedia.org/wiki/NIST_hash_function_competition) held by the NIST in which notable cryptographers submitted their algorithms.
-
-Within MaxCoin, the 256-bit variant of the algorithm is used.
