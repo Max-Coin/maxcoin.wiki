@@ -4,7 +4,7 @@ This page intends to highlight the main differences between the MaxCoin protocol
 
 Messages in the MaxCoin protocol begin with the bytes <code>{0xf9, 0xbe, 0xbb, 0xd2}</code>.
 
-### Addresses
+### MaxCoin Addresses
 
 MaxCoin addresses always begin with an <code>m</code> character (byte 110). The script addresses always begin with an <code>n</code> character (byte 112). Testnet addresses always begin with <code>t</code> (byte 127) and <code>u</code> (byte 130) respectively.
 
