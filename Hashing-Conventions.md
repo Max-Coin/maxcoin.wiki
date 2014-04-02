@@ -1,4 +1,4 @@
-This page describes the various hashing conventions within MaxCoin. It is written for a technical audience and will likely only be useful for developers.
+This page describes the various hashing conventions within MaxCoin. It is written for a technical audience and is designed to be of use for advanced users and developers.
 
 ### Message Format
 
