@@ -9,3 +9,5 @@ Addresses within MaxCoin are almost identical to those in Bitcoin. A MaxCoin add
 This is essentially the same as with Bitcoin except using a single round of Keccak instead of a double round of SHA256 when calculating the checksum.
 
 Examples of how to generate MaxCoin addresses in a variety of languages can be found [here](https://github.com/Max-Coin/maxcoin-address-examples).
+
+MaxCoin addresses always begin with an 'm', encoded by a bye with a decimal value of 110. MaxCoin private keys always begin with a byte with a decimal value of 128.
