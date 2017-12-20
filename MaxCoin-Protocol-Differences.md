@@ -14,6 +14,10 @@ The complete message format can be seen below:
  ? message payload
 ```
 
+### Proof of Work
+
+The target blockrate for MaxCoin is `30s`. The difficulty retargeting timespan is `3 minutes`. The maximum difficulty target is `0x1e00ffff` (`~uint256(0) >> 24`).
+
 ### MaxCoin Addresses
 
 MaxCoin addresses always begin with an <code>m</code> character (byte 110). The script addresses always begin with an <code>n</code> character (byte 112). Testnet addresses always begin with <code>t</code> (byte 127) and <code>u</code> (byte 130) respectively.
