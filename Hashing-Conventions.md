@@ -2,11 +2,11 @@ This page describes the various hashing conventions within MaxCoin. It is writte
 
 ### Message Format
 
-The checksum used within the message format uses the [Keccak](Keccak Algorithm) algorithm. More detail about the message format can be found on the [MaxCoin Protocol Differences](MaxCoin Protocol Differences) page.
+The checksum used within the message format uses the Keccak algorithm. More detail about the message format can be found on the [MaxCoin Protocol Differences](MaxCoin Protocol Differences) page.
 
 ### MaxCoin Addresses
 
-The address format within MaxCoin uses the [Keccak](Keccak Algorithm) algorithm in place of a double [SHA-256](http://en.wikipedia.org/wiki/SHA-2) hash. More detail about MaxCoin addresses can be found on the [MaxCoin Addresses](MaxCoin Addresses) page.
+The address format within MaxCoin uses the Keccak algorithm in place of a double [SHA-256](http://en.wikipedia.org/wiki/SHA-2) hash. More detail about MaxCoin addresses can be found on the [MaxCoin Addresses](MaxCoin Addresses) page.
 
 ### Transactions
 
