@@ -18,4 +18,4 @@ This is the same as Bitcoin. It uses a double [SHA-256](http://en.wikipedia.org/
 
 ### Peers Database
 
-The checksums within the `CAddrDB` class, responsible for reading the peers database, `peers.dat`, use the (Keccak)[Keccak Algorithm] algorithm.
+The checksums within the `CAddrDB` class, responsible for reading the peers database, `peers.dat`, use the Keccak algorithm.
