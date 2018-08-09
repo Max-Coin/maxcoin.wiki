@@ -14,7 +14,11 @@ The transaction hash (txid) uses a single [SHA-256](http://en.wikipedia.org/wiki
 
 ### Merkle Tree
 
-This is the same as Bitcoin. It uses a double [SHA-256](http://en.wikipedia.org/wiki/SHA-2) hash.
+It uses a single [SHA-256](http://en.wikipedia.org/wiki/SHA-2) hash.
+
+### Diff multiplier 
+
+Difficulty multiplier is set to 128 for MaxCoin.
 
 ### Peers Database
 
